@@ -57,6 +57,8 @@ Launch the Death Certification SMART on FHIR app: [Launch](https://launch.smarth
 
 5. Click the "Submit" button. The record will be imported into Nightingale, and will appear under the "doc1@example.com" physician account for continued editing/attesting/registration. It will also be available under the "admin@example.com" admin's dashboard page for inspection/exporting.
 
+Note: You may need to refresh the admin's dashboard page to see the record appear, if you had the page loaded before submitting it to Nightingale.
+
 ## Downloading FHIR (or IJE) records from Nightingale
 
 By completing the previous section, or by building a new death record in Nightingale from scratch, you can then export the Nightingale death record as FHIR JSON or XML, or even IJE mortality format. To do this, log in as the "admin@example.com" user, with password "123456". The record will be listed on the dashboard page. You can export/download the record using the download button, as below:
