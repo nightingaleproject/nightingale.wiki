@@ -44,6 +44,7 @@ The FHIR endpoint is: `http://localhost:3000/fhir/v1/death_records.json`.
 ## Submitting FHIR death records to Nightingale from the Death Certification SMART on FHIR app
 
 Launch the Death Certification SMART on FHIR app: [Launch](https://launch.smarthealthit.org/ehr.html?app=https%3A%2F%2Fnightingaleproject.github.io%2Ffhir-death-refactor%2Flaunch%3Flaunch%3DeyJhIjoiMSIsImYiOiIxIn0%26iss%3Dhttps%253A%252F%252Flaunch.smarthealthit.org%252Fv%252Fr3%252Ffhir&user=)
+
 (note: source code is available at: [https://github.com/nightingaleproject/fhir-death-refactor](https://github.com/nightingaleproject/fhir-death-refactor)
 
 1. Log in as the default selected physician (Susan A Clark, MD).
@@ -54,7 +55,7 @@ Launch the Death Certification SMART on FHIR app: [Launch](https://launch.smarth
 
 4. On the final step, "Review and Submit", at the bottom of the page is an endpoint text box you can edit. Set this value to match your locally running Nightingale instance, such as: `http://127.0.0.1:3000/fhir/v1/death_records.json`.
 
-5. Click the "Submit" button. The record will be imported into Nightingale, and will appear under the "doc1@example.com" physician account. It will also be available under the "admin@example.com" admin's dashboard page.
+5. Click the "Submit" button. The record will be imported into Nightingale, and will appear under the "doc1@example.com" physician account for continued editing/attesting/registration. It will also be available under the "admin@example.com" admin's dashboard page for inspection/exporting.
 
 ## Downloading FHIR (or IJE) records from Nightingale
 
