@@ -24,7 +24,7 @@
 
 ```docker-compose up```
 
-6. Initialize the database (in another terminal window)"
+6. Initialize the database (in another terminal window):
 
 ```docker-compose run app rake db:create db:migrate```
 
@@ -34,9 +34,9 @@
 
 Done!
 
-The web interface should be accessible (if using new-ish Docker, localhost or 127.0.0.1 sometimes may need to replaced with a LAN level IP) at `http://localhost:80` or `http://127.0.0.1:80`.
+The web interface should be accessible (if using new-ish Docker; localhost or 127.0.0.1 sometimes may need to replaced with a LAN level IP) at `http://localhost:80` or `http://127.0.0.1:80`.
 
-The API endpoint should be accessible (if using new-ish Docker, localhost or 127.0.0.1 sometimes may need to replaced with a LAN level IP) at `http://localhost:3000` or `http://127.0.0.1:3000`.
+The API endpoint should be accessible (if using new-ish Docker; localhost or 127.0.0.1 sometimes may need to replaced with a LAN level IP) at `http://localhost:3000` or `http://127.0.0.1:3000`.
 
 
 ## Downloading FHIR (or IJE) records from Nightingale
