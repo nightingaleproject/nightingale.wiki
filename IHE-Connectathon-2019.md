@@ -58,5 +58,6 @@ Launch the Death Certification SMART on FHIR app: [Launch](https://launch.smarth
 
 ## Downloading FHIR (or IJE) records from Nightingale
 
-By completing the previous section, or by building a new death record in Nightingale from scratch, you can then export the Nightingale death record as FHIR JSON or XML, or even IJE mortality format. To do this, log in as the "admin@example.com" user, with password "123456". The record will be listed on the dashboard page. You can export/download the record using the gear icon:
+By completing the previous section, or by building a new death record in Nightingale from scratch, you can then export the Nightingale death record as FHIR JSON or XML, or even IJE mortality format. To do this, log in as the "admin@example.com" user, with password "123456". The record will be listed on the dashboard page. You can export/download the record using the download button, as below:
 
+![ng1](https://user-images.githubusercontent.com/14923551/50658001-01a23800-0f66-11e9-82eb-7ad147e91172.png)
