@@ -5,24 +5,31 @@
 **Requires Docker.**
 
 1. Clone the repository:
+
 ```git clone https://github.com/nightingaleproject/nightingale.git```
 
 2. Change into the clone repository:
+
 ```cd nightingale```
 
 3. Checkout the connectathon branch:
+
 ```git checkout connectathon19```
 
 4. Build the docker images:
+
 ```docker-compose build```
 
 5. Start the docker images:
+
 ```docker-compose up```
 
 6. Initialize the database (in another terminal window)"
+
 ```docker-compose run app rake db:create db:migrate```
 
 7. Initialize Nightingale to use demonstration user accounts/geographic data:
+
 ```docker-compose run app rake nightingale:demo:setup```
 
 Done!
