@@ -1,1 +1,1 @@
-Nightingale
+[Setting up Nightingale for experimentation at the IHE Connectathon 2019](IHE-Connectathon-2019)
