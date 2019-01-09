@@ -16,48 +16,53 @@
 
 ```git checkout connectathon19```
 
-4. Build the docker images:
+4. Build and run the docker images:
 
-```docker-compose build```
-
-5. Start the docker images:
-
-```docker-compose up```
+```docker-compose up --build```
 
 6. Initialize the database (in another terminal window):
 
 ```docker-compose run app rake db:create db:migrate```
 
-7. Initialize Nightingale to use demonstration user accounts/geographic data:
+7. Initialize Nightingale to use demonstration user accounts/geographic data (in another terminal window):
 
 ```docker-compose run app rake nightingale:demo:setup```
 
 Done!
 
-The web interface should be accessible (if using new-ish Docker; localhost or 127.0.0.1 sometimes may need to replaced with a LAN level IP) at `http://localhost:80` or `http://127.0.0.1:80`.
+The web interface should be accessible at `http://localhost:80` or `http://<local IP>:80`.
 
-The API endpoint should be accessible (if using new-ish Docker; localhost or 127.0.0.1 sometimes may need to replaced with a LAN level IP) at `http://localhost:3000` or `http://127.0.0.1:3000`.
+The FHIR API endpoint should be accessible at `http://localhost:3000/fhir/v1/death_records.json` or `http://<local IP>:3000/fhir/v1/death_records.json`.
 
-The FHIR endpoint is: `http://localhost:3000/fhir/v1/death_records.json`.
-
+A copy of the Death Certification SMART on FHIR app is accessible at `http://localhost:8080` or `http://<local IP>:8080`.
 
 ## Submitting FHIR death records to Nightingale from the Death Certification SMART on FHIR app
 
-Launch the Death Certification SMART on FHIR app: [Launch](https://launch.smarthealthit.org/ehr.html?app=https%3A%2F%2Fnightingaleproject.github.io%2Ffhir-death-refactor%2Flaunch%3Flaunch%3DeyJhIjoiMSIsImYiOiIxIn0%26iss%3Dhttps%253A%252F%252Flaunch.smarthealthit.org%252Fv%252Fr3%252Ffhir&user=)
+Connect to the running copy of the Death Certification SMART on FHIR app that Docker has spun up in a browser (prefer Chrome or Firefox, but IE 9+ will also work): `http://localhost:8080` or `http://<local IP>:8080`
 
 (note: source code is available at: [https://github.com/nightingaleproject/fhir-death-refactor](https://github.com/nightingaleproject/fhir-death-refactor)
 
-1. Log in as the default selected physician (Susan A Clark, MD).
+You will see the welcome page:
 
-2. Select a patient. "Mrs. Mabelle MacGyver" is recommended, as this patient is deceased and has various medical history elements available.
+![w1](https://user-images.githubusercontent.com/14923551/50924418-8a651c00-141d-11e9-9597-06413e35ec6c.png)
+
+1. Enter a FHIR endpoint to pull a record from. The default of `https://syntheticmass.mitre.org/fhir` is a good choice.
+
+2. Press "Search", and select a patient. If using the default FHIR endpoint, a good choice is "Nils374 Doyle303".
 
 3. Complete the Death Certification process.
 
-4. On the final step, "Review and Submit", at the bottom of the page is an endpoint text box you can edit. Set this value to match your locally running Nightingale instance, such as: `http://127.0.0.1:3000/fhir/v1/death_records.json`.
+![w2](https://user-images.githubusercontent.com/14923551/50924556-e0d25a80-141d-11e9-94f8-a794b5de6c7f.png)
+
+4. On the final step, "Review and Submit", at the bottom of the page is an endpoint text box you can edit. This is by default set to the same endpoint that was set up by the Docker configuration, so you should not have to change it. 
 
 5. Click the "Submit" button. The record will be imported into Nightingale, and will appear under the "doc1@example.com" physician account for continued editing/attesting/registration. It will also be available under the "admin@example.com" admin's dashboard page for inspection/exporting.
 
 Note: You may need to refresh the admin's dashboard page to see the record appear, if you had the page loaded before submitting it to Nightingale.
+
+You can also download the FHIR Bundle (in JSON format) right from this Review page to your local computer. To do this, use the "Download FHIR Bundle" at the bottom of this page.
+
+![w3](https://user-images.githubusercontent.com/14923551/50924707-59391b80-141e-11e9-8a80-a2260e10ca4c.png)
 
 ## Downloading FHIR (or IJE) records from Nightingale
 
