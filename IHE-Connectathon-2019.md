@@ -56,17 +56,17 @@ You will see the welcome page:
 
 4. On the final step, "Review and Submit", at the bottom of the page is an endpoint text box you can edit. This is by default set to the same endpoint that was set up by the Docker configuration, so you should not have to change it. 
 
-5. Click the "Submit" button. The record will be imported into Nightingale, and will appear under the "doc1@example.com" physician account for continued editing/attesting/registration. It will also be available under the "admin@example.com" admin's dashboard page for inspection/exporting.
-
-Note: You may need to refresh the admin's dashboard page to see the record appear, if you had the page loaded before submitting it to Nightingale.
-
-You can also download the FHIR Bundle (in JSON format) right from this Review page to your local computer. To do this, use the "Download FHIR Bundle" at the bottom of this page.
+**Note**: You can also download the FHIR Bundle (in JSON format) right from this Review page to your local computer. To do this, use the "Download FHIR Bundle" at the bottom of this page.
 
 ![w3](https://user-images.githubusercontent.com/14923551/50924707-59391b80-141e-11e9-8a80-a2260e10ca4c.png)
 
+5. Click the "Submit" button. The record will be imported into Nightingale, and will appear under the "doc1@example.com" physician account for continued editing/attesting/registration. It will also be available under the "admin@example.com" admin's dashboard page for inspection/exporting.
+
+**Note**: You may need to refresh the admin's dashboard page to see the record appear, if you had the page loaded before submitting it to Nightingale.
+
 ## Uploading and Importing records into Nightingale
 
-If, for whatever reason, you cannot POST FHIR records to Nightingale's FHIR endpoint (e.g. to network proxy issues), the admin user has the ability to directly import records by uploading them.
+If, for whatever reason, you cannot POST FHIR records to Nightingale's FHIR endpoint (e.g. due to network proxy issues), the admin user has the ability to directly upload records using a file picker to import them.
 
 1. To do this, log in as the "admin@example.com" user, with password "123456".
 
