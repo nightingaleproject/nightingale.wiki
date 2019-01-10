@@ -2,7 +2,7 @@
 
 ## Spinning up Nightingale using Docker
 
-**Requires Docker.**
+**Requires [Docker](https://www.docker.com/get-started).**
 
 1. Clone the repository:
 
