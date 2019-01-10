@@ -64,6 +64,28 @@ You can also download the FHIR Bundle (in JSON format) right from this Review pa
 
 ![w3](https://user-images.githubusercontent.com/14923551/50924707-59391b80-141e-11e9-8a80-a2260e10ca4c.png)
 
+## Uploading and Importing records into Nightingale
+
+If, for whatever reason, you cannot POST FHIR records to Nightingale's FHIR endpoint (e.g. to network proxy issues), the admin user has the ability to directly import records by uploading them.
+
+1. To do this, log in as the "admin@example.com" user, with password "123456".
+
+2. On the top navigation bar, there is a button called "Admin" (see below), click this.
+
+![t1](https://user-images.githubusercontent.com/14923551/50987215-01aab680-14d7-11e9-875a-1a2e64794968.png)
+
+3. Various admin utilities will be listed. Select the "Import FHIR Records" option.
+
+![t2](https://user-images.githubusercontent.com/14923551/50987216-01aab680-14d7-11e9-85db-25e0d1fcea9f.png)
+
+4. Use the upload tool to choose a valid FHIR XML or JSON record from your local system. Press "Upload" when ready to upload.
+
+![t3](https://user-images.githubusercontent.com/14923551/50987217-01aab680-14d7-11e9-8627-99bd89f51a9c.png)
+
+5. If the record was valid, and imported successfully, you will be redirected back to the dashboard page, and the record will now be listed. If there was an error, you will be redirected to a page displaying the error.
+
+![t4](https://user-images.githubusercontent.com/14923551/50987218-01aab680-14d7-11e9-83d8-c815431f54ec.png)
+
 ## Downloading FHIR (or IJE) records from Nightingale
 
 By completing the previous section, or by building a new death record in Nightingale from scratch, you can then export the Nightingale death record as FHIR JSON or XML, or even IJE mortality format. To do this, log in as the "admin@example.com" user, with password "123456". The record will be listed on the dashboard page. You can export/download the record using the download button, as below:
